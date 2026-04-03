@@ -122,6 +122,12 @@ The repo is therefore optimized for:
 - `collab/` and `data/firebase.ts` are critical for multiplayer and persistence.
 - Alias configuration across Vite, Vitest, and TSConfig must remain aligned.
 
+## Related Docs
+
+- Expanded architecture description: `docs/technical/architecture.md`
+- Product framing for these patterns: `docs/product/PRD.md`
+- Shared domain terms: `docs/product/domain-glossary.md`
+
 ## Verified From Source
 
 - `excalidraw-app/App.tsx`

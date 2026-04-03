@@ -54,6 +54,12 @@ This repository is not only a drawing app. It is a combined platform with two de
 - the end-user Excalidraw web application;
 - an embeddable React editor package for integration into other systems.
 
+## Related Docs
+
+- Technical architecture details: `docs/technical/architecture.md`
+- Product requirements context: `docs/product/PRD.md`
+- Domain terminology: `docs/product/domain-glossary.md`
+
 ## Verified From Source
 
 - `package.json`
