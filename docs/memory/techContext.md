@@ -103,6 +103,11 @@ Defined in `excalidraw-app/package.json`:
 - The container name is `excalidraw`
 - The development setup mounts the whole repository as a volume
 
+## Related Docs
+
+- Detailed runtime architecture: `docs/technical/architecture.md`
+- Developer onboarding and local setup: `docs/technical/dev-setup.md`
+
 ## Verified From Source
 
 - `package.json`
